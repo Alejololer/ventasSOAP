@@ -1,0 +1,65 @@
+# Visual Studio / .NET Core
+.vs/
+.vscode/
+.idea/
+
+# Build folders
+/bin/
+/obj/
+/out/
+/artifacts/
+
+# Rider
+*.sln.iml
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+.nuget/
+*.nupkg
+
+# Publish output
+*.Publish.xml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ASP.NET Core
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Configuration files that may contain secrets
+appsettings.Development.json
+local.settings.json
+secrets.json
+
+# Visual Studio cache files
+*.dbmdl
+*.bak
+*.backup
+
+# Test results
+TestResults/
+
+# VS Code workspace history
+.history/
+
+# Temporary files
+*.tmp
+*.temp
+
+# dotnet tool files
+.dotnet_tool_restore
+
+# Generated files
+**/Generated/**
